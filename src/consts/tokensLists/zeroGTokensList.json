@@ -1,0 +1,86 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": ["wowmax"],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "0G",
+      "name": "0G",
+      "decimals": 18,
+      "chainId": 16661,
+      "logoURI": "https://assets.coingecko.com/coins/images/69096/standard/0G_1024x1024_Circular_Outlined.png?1758637574",
+      "tags": ["native"]
+    },
+    {
+      "address": "0x1cd0690ff9a693f5ef2dd976660a8dafc81a109c",
+      "symbol": "W0G",
+      "name": "Wrapped 0G",
+      "decimals": 18,
+      "chainId": 16661,
+      "logoURI": "https://www.geckoterminal.com/_next/image?url=https%3A%2F%2Fcoin-images.coingecko.com%2Fcoins%2Fimages%2F69802%2Flarge%2F0g.png%3F1759722054&w=48&q=75",
+      "tags": ["wrappedNative"]
+    },
+    {
+      "address": "0x1f3aa82227281ca364bfb3d253b0f1af1da6473e",
+      "symbol": "USDC.e",
+      "name": "Bridged USDC",
+      "decimals": 6,
+      "chainId": 16661,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69682/large/usdc.jpg?1759290386",
+      "tags": []
+    },
+    {
+      "address": "0x564770837ef8bbf077cfe54e5f6106538c815b22",
+      "symbol": "WETH",
+      "name": "WETH",
+      "decimals": 18,
+      "chainId": 16661,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69466/large/weth_2.jpg?1758701596",
+      "tags": []
+    },
+    {
+      "address": "0x7bbc63d01ca42491c3e084c941c3e86e55951404",
+      "symbol": "st0G",
+      "name": "Gimo Staked 0G",
+      "decimals": 18,
+      "chainId": 16661,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69802/large/0g.png?1759722054",
+      "tags": []
+    },
+    {
+      "address": "0xa5613ac7f1e83a68719b1398c8f6aaa25581db82",
+      "symbol": "cbBTC",
+      "name": "Coinbase Wrapped BTC",
+      "decimals": 8,
+      "chainId": 16661,
+      "logoURI": "https://assets.coingecko.com/coins/images/40143/standard/cbbtc.webp?1726136727",
+      "tags": []
+    },
+    {
+      "address": "0x1e8f1ddae579222d2b86fe398934815892a06d75",
+      "symbol": "PANDA",
+      "name": "0G Mascot",
+      "decimals": 18,
+      "chainId": 16661,
+      "logoURI": "https://assets.geckoterminal.com/509fvnyqni3frfh7g5ab7g9e1eke",
+      "tags": []
+    },
+    {
+      "address": "0x59ef6f3943bbdfe2fb19565037ac85071223e94c",
+      "symbol": "PAI",
+      "name": "Panda AI",
+      "decimals": 9,
+      "chainId": 16661,
+      "logoURI": "https://raw.githubusercontent.com/0G-X/jaine-token-lists/main/assets/mainnet/PAI.svg",
+      "tags": ["notDelete"]
+    }
+  ]
+}

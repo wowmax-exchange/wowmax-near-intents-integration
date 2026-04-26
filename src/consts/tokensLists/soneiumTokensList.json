@@ -1,0 +1,264 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ETH",
+      "name": "ETH",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xba9986d2381edf1da03b0b9c1f8b00dc4aacc369",
+      "symbol": "USDC.e",
+      "name": "USD Coin",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x3a337a6ada9d885b6ad95ec48f9b75f197b5ae35",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2cae934a1e84f693fbb78ca5ed3b0a6893259441",
+      "symbol": "ASTR",
+      "name": "Astar Token",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x717327a6325e0541a384a1e6c20194ba54c07a3d",
+      "symbol": "Toro",
+      "name": "Toro Inoue",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xf24e57b1cb00d98c31f04f86328e22e8fca457fb",
+      "symbol": "SONE",
+      "name": "Sone Token",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2fc9a87b1ef46dcddf4801c36d752e0d5f243e4b",
+      "symbol": "nrETH",
+      "name": "Neemo ReStaked Ether",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x5eebdc6bc22b64888bf8c448cd67b2aeeae4aedd",
+      "symbol": "aibo",
+      "name": "aibo",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hidden",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x6c460b2c6d6719562d5da43e5152b375e79b9a8b",
+      "symbol": "PUFETH",
+      "name": "pufETH",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x102d758f688a4c1c5a80b116bd945d4455460282",
+      "symbol": "USD0",
+      "name": "Stargate USD0 (Bridged)",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69528/large/usdt0.jpg?1758873945",
+      "tags": []
+    },
+    {
+      "address": "0x0555e30da8f98308edb960aa94c0db47230d2b9c",
+      "symbol": "WBTC",
+      "name": "Wrapped BTC",
+      "decimals": 8,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png?1764496367",
+      "tags": []
+    },
+    {
+      "address": "0x3b0dc2dac9498a024003609031d973b1171de09e",
+      "symbol": "wstASTR",
+      "name": "Warpped stASTR",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54782/large/wstASTR.png?1741570094",
+      "tags": []
+    },
+    {
+      "address": "0x139450c2dcef827c9a2a0bb1cb5506260940c9fd",
+      "symbol": "sSuperUSD",
+      "name": "sSuperUSD boring vault",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/67821/large/sSuperUSD_200x200.png?1753943152",
+      "tags": []
+    },
+    {
+      "address": "0x4556d691fb7d0870cdc6a83c507b43e746195fdd",
+      "symbol": "MUP",
+      "name": "MUP",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xda14b3b7aef494b8c37ed9710d14e44d490316fa",
+      "symbol": "yayAgETH",
+      "name": "Yay Kelp DAO’s Airdrop Gain ETH",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54281/large/yayagETH200w.png?1739438881",
+      "tags": []
+    },
+    {
+      "address": "0xc67476893c166c537afd9bc6bc87b3f228b44337",
+      "symbol": "nsASTR",
+      "name": "Neemo Staked Astar",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/53907/large/nsASTR_2x.png?1737707599",
+      "tags": []
+    },
+    {
+      "address": "0xf765356c901a064a74fa4560622f21c91048c3d7",
+      "symbol": "SUPER",
+      "name": "SuperVerse",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/14040/large/SV-Logo-200x200.png?1706880312",
+      "tags": []
+    },
+    {
+      "address": "0xaa9bd8c957d803466fa92504bdd728cc140f8941",
+      "symbol": "wstETH",
+      "name": "Wrapped liquid staked Ether 2.0",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xcd5f8041be4b68186e3d9004c9c50218b5edaede",
+      "symbol": "Cake",
+      "name": "PancakeSwap Token",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x3f99231dd03a9f0e7e3421c92b7b90fbe012985a",
+      "symbol": "USDSC",
+      "name": "Startale USD",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "https://assets.coingecko.com/coins/images/70883/large/stataleusd_2x.png",
+      "tags": [
+        "notDelete"
+      ]
+    },
+    {
+      "address": "0x1217bfe6c773eec6cc4a38b5dc45b92292b6e189",
+      "symbol": "oUSDT",
+      "name": "OpenUSDT",
+      "decimals": 6,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54815/large/ousdt.jpg?1741848258",
+      "tags": []
+    },
+    {
+      "address": "0x54e86315c03217b76a7466c302245fd10ebef25a",
+      "symbol": "yaySTONE",
+      "name": "Yay StakeStone Ether",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54279/large/Yay!_Stone200w.png?1739438931",
+      "tags": []
+    },
+    {
+      "address": "0xb1b385542b6e80f77b94393ba8342c3af699f15c",
+      "symbol": "USR",
+      "name": "Resolv USD",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/40008/large/USR_LOGO.png?1725222638",
+      "tags": []
+    },
+    {
+      "address": "0x7f9adfbd38b669f03d1d11000bc76b9aaea28a81",
+      "symbol": "XVELO",
+      "name": "Superchain Velodrome",
+      "decimals": 18,
+      "chainId": 1868,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

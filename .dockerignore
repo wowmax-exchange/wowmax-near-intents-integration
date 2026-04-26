@@ -1,0 +1,14 @@
+node_modules
+
+/dist
+
+.history
+.git
+.idea
+
+# next.js
+/.next/
+/out/
+
+# production
+/build

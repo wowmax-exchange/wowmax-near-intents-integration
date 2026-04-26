@@ -1,0 +1,490 @@
+{
+  "symbol": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5555555555555555555555555555555555555555",
+      "symbol": "WHYPE",
+      "name": "Wrapped HYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+      "symbol": "USD₮0",
+      "name": "USD₮0",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "logoSymbol": "USDT0",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5748ae796ae46a4f1348a1693de4b50560485562",
+      "symbol": "LHYPE",
+      "name": "Looped HYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb50a96253abdf803d85efcdce07ad8becbc52bd5",
+      "symbol": "USDHL",
+      "name": "Hyper USD",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+      "symbol": "USDe",
+      "name": "USDeOFT",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x27ec642013bcb3d80ca3706599d3cda04f6f4452",
+      "symbol": "UPUMP",
+      "name": "Unit Pump",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xbe6727b535545c67d5caa73dea54865b92cf7907",
+      "symbol": "UETH",
+      "name": "Unit Ethereum",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9fdbda0a5e284c32744d2f17ee5c74b284993463",
+      "symbol": "UBTC",
+      "name": "Unit Bitcoin",
+      "decimals": 8,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x47bb061c0204af921f43dc73c7d7768d2672ddee",
+      "symbol": "BUDDY",
+      "name": "alright buddy",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x3b4575e689ded21caad31d64c4df1f10f3b2cedf",
+      "symbol": "UFART",
+      "name": "Unit Fartcoin",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb5fe77d323d69eb352a02006ea8ecc38d882620c",
+      "symbol": "KEI",
+      "name": "KEI Stablecoin",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9b498c3c8a0b8cd8ba1d9851d40d186f1872b44e",
+      "symbol": "PURR",
+      "name": "Purr",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x068f321fa8fb9f0d135f290ef6a3e2813e1c8a29",
+      "symbol": "USOL",
+      "name": "Unit Solana",
+      "decimals": 9,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xf4d9235269a96aadafc9adae454a0618ebe37949",
+      "symbol": "XAUt0",
+      "name": "XAUt0",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+      "symbol": "kHYPE",
+      "name": "Kinetiq Staked HYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1ecd15865d7f8019d546f76d095d9c93cc34edfa",
+      "symbol": "LIQD",
+      "name": "LiquidLaunch",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1359b05241ca5076c9f59605214f4f84114c0de8",
+      "symbol": "WHLP",
+      "name": "Wrapped HLP",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xffaa4a3d97fe9107cef8a3f48c069f577ff76cc1",
+      "symbol": "stHYPE",
+      "name": "Staked HYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+      "symbol": "wstHYPE",
+      "name": "Staked HYPE Shares",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x11735dbd0b97cfa7accf47d005673ba185f7fd49",
+      "symbol": "CATBAL",
+      "name": "CATBAL",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x96c6cbb6251ee1c257b2162ca0f39aa5fa44b1fb",
+      "symbol": "hbHYPE",
+      "name": "Hyperbeat Ultra HYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x0ad339d66bf4aed5ce31c64bc37b3244b6394a77",
+      "symbol": "USR",
+      "name": "Resolv USD",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xdabb040c428436d41cecd0fb06bcfdbaad3a9aa8",
+      "symbol": "mHYPE",
+      "name": "Hyperpie Staked mHYPE",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x00fdbc53719604d924226215bc871d55e40a1009",
+      "symbol": "LOOP",
+      "name": "Looping Collective",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x7dcffcb06b40344eeced2d1cbf096b299fe4b405",
+      "symbol": "RUB",
+      "name": "RUB",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xf2e6a23b1aa09565fdb3a77af7772709de3f4f95",
+      "symbol": "LILLY",
+      "name": "Lilly",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xe6829d9a7ee3040e1276fa75293bde931859e8fa",
+      "symbol": "cmETH",
+      "name": "cmETH",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5e105266db42f78fa814322bce7f388b4c2e61eb",
+      "symbol": "hbUSDT",
+      "name": "Hyperbeat USDT",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x9ab96a4668456896d45c301bc3a15cee76aa7b8d",
+      "symbol": "rUSDC",
+      "name": "Relend Network USDC",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb09158c8297acee00b900dc1f8715df46b7246a6",
+      "symbol": "VEGAS",
+      "name": "Vegas",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xa320d9f65ec992eff38622c63627856382db726c",
+      "symbol": "HFUN",
+      "name": "HFUN",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xc061d38903b99ac12713b550c2cb44b221674f94",
+      "symbol": "hbBTC",
+      "name": "Hyperbeat Ultra uBTC",
+      "decimals": 8,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x2e9cd3e4489ccfc041697f34306eb462b278ddf9",
+      "symbol": "pHBEAT-1",
+      "name": "Rumpel Pt: Hyprbeat S1",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x502ee789b448aa692901fe27ab03174c90f07dd1",
+      "symbol": "stLOOP",
+      "name": "Staked LOOP",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x62d5dd0190376c444a4b2e2e860aa392ec83ed80",
+      "symbol": "JOFF",
+      "name": "Chomolon Joff",
+      "decimals": 8,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xac854e5b5ec3be1cd0532fdd7653f25f4873383d",
+      "symbol": "pSENT-1",
+      "name": "Rumpel Pt: Sentiment S1",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x04d02cb2e963b4490ee02b1925223d04f9d83fc6",
+      "symbol": "CAT",
+      "name": "CAT",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xc1631903081b19f0b7117f34192c7db48960989c",
+      "symbol": "NIGGO",
+      "name": "Finding Niggo in the vast hyperliquid ocean",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x02c6a2fa58cc01a18b8d9e00ea48d65e4df26c70",
+      "symbol": "feUSD",
+      "name": "feUSD",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1bee6762f0b522c606dc2ffb106c0bb391b2e309",
+      "symbol": "PiP",
+      "name": "PiP",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x27249fc563e0308f7a9e27b23379527b06357d72",
+      "symbol": "HP",
+      "name": "Hypepe",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x266a2491f782eb03b369760889fff8785efb3e46",
+      "symbol": "TIME",
+      "name": "TIME",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xc53ac24320e3a54c7211e4993c8095078a0cb3cf",
+      "symbol": "WGC",
+      "name": "Wild Goat Coin",
+      "decimals": 6,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x52e444545fbe9e5972a7a371299522f7871aec1f",
+      "symbol": "JEFF",
+      "name": "JEFF",
+      "decimals": 18,
+      "chainId": 999,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    }
+  ]
+}

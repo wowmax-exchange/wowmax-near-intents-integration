@@ -1,0 +1,109 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "OKB",
+      "name": "OKB",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1e4a5963abfd975d8c9021ce480b42188849d41d",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5a77f1443d16ee5761d310e38b62f77f726bc71c",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5574730e54e167e2fd0003aed0d6ce31ed8b4600",
+      "symbol": "OKcat",
+      "name": "OKcat",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x7a8d02fcf6bdf062a8365d71bf4c59f8671ce4f9",
+      "symbol": "AIPEPE",
+      "name": "AIPEPE",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x158a8e57686e8b4a6bcc795f07f5f25453befe3e",
+      "symbol": "XDO",
+      "name": "XdogOKB",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x980855ca48b601df572e6877ff908c8bed38bcb5",
+      "symbol": "OKOX",
+      "name": "OKOX",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xf782e172a14ee1c85cd980c15375ba0e87957028",
+      "symbol": "TCAT",
+      "name": "Tiny Tiger Cat",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xe538905cf8410324e03a5a23c1c177a474d59b2b",
+      "symbol": "WOKB",
+      "name": "Wrapped OKB",
+      "decimals": 18,
+      "chainId": 196,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    }
+  ]
+}

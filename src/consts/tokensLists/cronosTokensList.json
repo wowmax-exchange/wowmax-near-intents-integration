@@ -1,0 +1,392 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "CRO",
+      "name": "CRO",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5c7f8a570d578ed84e63fdfa7b1ee72deae1ae23",
+      "symbol": "WCRO",
+      "name": "Wrapped CRO",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2d03bece6747adc00e1a131bba1469c15fd11e03",
+      "symbol": "VVS",
+      "name": "VVSToken",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xc21223249ca28397b4b6541dffaecc539bff0c59",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "decimals": 6,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xd42e078cea2be8d03cd9dfecc1f0d28915edea78",
+      "symbol": "USC",
+      "name": "USC Stablecoin",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xe44fd7fcb2b1581822d0c862b68222998a0c299a",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x062e66477faf219f25d27dced647bf57c3107d52",
+      "symbol": "WBTC",
+      "name": "Wrapped BTC",
+      "decimals": 8,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb888d8dd1733d72681b30c00ee76bde93ae7aa93",
+      "symbol": "ATOM",
+      "name": "ATOM",
+      "decimals": 6,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x66e428c3f67a68878562e79a0234c1f83c208770",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xbed48612bc69fa1cab67052b42a95fb30c1bcfee",
+      "symbol": "SHIB",
+      "name": "SHIBA INU",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1a8e39ae59e5556b56b76fcba98d22c9ae557396",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "decimals": 8,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9fae23a2700feecd5b93e43fdbc03c76aa7c08a6",
+      "symbol": "LCRO",
+      "name": "Liquid CRO",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xdd73dea10abc2bff99c60882ec5b2b81bb1dc5b2",
+      "symbol": "TONIC",
+      "name": "Tectonic Governance Token",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x83afb1c32e5637acd0a452d87c3249f4a9f0013a",
+      "symbol": "FUL",
+      "name": "FUL",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x6b431b8a964bfcf28191b07c91189ff4403957d0",
+      "symbol": "CORGIAI",
+      "name": "CorgiAI",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x3b41b27e74dd366ce27cb389dc7877d4e1516d4d",
+      "symbol": "MERY",
+      "name": "Mistery",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/36620/large/Mistery_Fam_%281%29.png?1711980099",
+      "tags": []
+    },
+    {
+      "address": "0xccccccccdbec186dc426f8b5628af94737df0e60",
+      "symbol": "CAW",
+      "name": "crow with knife",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/36067/large/200px.png?1710405601",
+      "tags": []
+    },
+    {
+      "address": "0x9d8c68f185a04314ddc8b8216732455e8dbb7e45",
+      "symbol": "LION",
+      "name": "Loaded Lions",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54686/large/_LION_Token_Artwork.png?1741015702",
+      "tags": []
+    },
+    {
+      "address": "0xf24409d155965ca87c45ad5bc084ad8ad3be4f39",
+      "symbol": "BARA",
+      "name": "Capybara Nation",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/51932/large/Capybara_Icon_1.png?1732205150",
+      "tags": []
+    },
+    {
+      "address": "0xcbf0adea24fd5f32c6e7f0474f0d1b94ace4e2e7",
+      "symbol": "CROID",
+      "name": "Cronos ID Token",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/28498/large/Cronos_ID_Logo.png?1696527490",
+      "tags": []
+    },
+    {
+      "address": "0x0224010ba2d567ffa014222ed960d1fa43b8c8e1",
+      "symbol": "MTD",
+      "name": "Minted Token",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/26893/large/MTD_Token_%282%29.png?1696525951",
+      "tags": []
+    },
+    {
+      "address": "0xd2ee4bd0d1be7e84160dc459006f6e0970f8313c",
+      "symbol": "H2",
+      "name": "H2Token",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/39766/large/H2_Finance.png?1724018149",
+      "tags": []
+    },
+    {
+      "address": "0x81749e7258f9e577f61f49abeeb426b70f561b89",
+      "symbol": "PAXG",
+      "name": "Paxos Gold",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xb157c8560984eba102334c5eb4f0416952747a6e",
+      "symbol": "BALLZ",
+      "name": "Ballz of Steel",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/52504/large/IMG_7121.JPG?1733478554",
+      "tags": []
+    },
+    {
+      "address": "0x9be47e9dca99a6f5cb3666d079571ec229ae2ca4",
+      "symbol": "DIP",
+      "name": "Buy the Dip",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x7a7c9db510ab29a2fc362a4c34260becb5ce3446",
+      "symbol": "CDCETH",
+      "name": "Crypto.com Wrapped Staked ETH",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xdb7d0a1ec37de1de924f8e8adac6ed338d4404e9",
+      "symbol": "VNO",
+      "name": "VenoToken",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/28799/large/Veno_Token_dark.png?1696527777",
+      "tags": []
+    },
+    {
+      "address": "0x96733708c4157218b6e6889eb9e16b1df7873061",
+      "symbol": "AGENTFUN",
+      "name": "AgentFun.AI",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/52133/large/AIFUN_%282%29.png?1732639482",
+      "tags": []
+    },
+    {
+      "address": "0xb9ce0dd29c91e02d4620f57a66700fc5e41d6d15",
+      "symbol": "XRP",
+      "name": "XRP",
+      "decimals": 6,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x63ed0a82cac237667c89cd6ac5bfa2317186fdaa",
+      "symbol": "CROB",
+      "name": "CROB",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/36978/large/RiOPseZH_400x400.jpg?1712917076",
+      "tags": []
+    },
+    {
+      "address": "0x75689264a5e2dab1b27ddfb2b10592872139659a",
+      "symbol": "LOAF",
+      "name": "LOAF",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38486/large/2024-06-07_16.12.53.jpg?1717749626",
+      "tags": []
+    },
+    {
+      "address": "0xf951ec28187d9e5ca673da8fe6757e6f0be5f77c",
+      "symbol": "USDC.e",
+      "name": "Bridged USDC (Stargate)",
+      "decimals": 6,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69316/large/usdc.jpg?1758186473",
+      "tags": []
+    },
+    {
+      "address": "0x0d0b4a6fc6e7f5635c2ff38de75af2e96d6d6804",
+      "symbol": "PACK",
+      "name": "Wolfies",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71685/large/logo-transparent.png?1769069913",
+      "tags": []
+    },
+    {
+      "address": "0xe1f864ae527d3646c222fe1b65460db2d6e62228",
+      "symbol": "NFX",
+      "name": "Nova Fox",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55925/large/Adobe_Express_2025-05-18_12.18.33.png?1747760272",
+      "tags": []
+    },
+    {
+      "address": "0xf2001b145b43032aaf5ee2884e456ccd805f677d",
+      "symbol": "DAI",
+      "name": "Dai Stablecoin",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/39819/large/dai.png?1724190900",
+      "tags": []
+    },
+    {
+      "address": "0xc9de0f3e08162312528ff72559db82590b481800",
+      "symbol": "SOL",
+      "name": "SOL",
+      "decimals": 9,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x747d6c858168b8cd6e537160320b5de58fd3367c",
+      "symbol": "XLM",
+      "name": "XLM",
+      "decimals": 7,
+      "chainId": 25,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x37888159581ac2cdea5fb9c3ed50265a19ede8dd",
+      "symbol": "FM",
+      "name": "Full Moon",
+      "decimals": 18,
+      "chainId": 25,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68003/large/FM.png?1754551719",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "UNIT0",
+      "name": "UNIT0",
+      "decimals": 18,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xcf43f7703d9b4e8835f977ef364b4014fa7e856e",
+      "symbol": "WUNIT0",
+      "name": "Wrapped UNIT0",
+      "decimals": 18,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb303d80db8415fd1d3c9fed68a52eeac9a052671",
+      "symbol": "USDT",
+      "name": "USDT",
+      "decimals": 6,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9ce808657ba90c65a2700b1ca5d943ec72834b52",
+      "symbol": "WBTC",
+      "name": "WBTC",
+      "decimals": 8,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1b100de3f13e3f8bb2f66fe58c1949c32e71248b",
+      "symbol": "WETH",
+      "name": "WETH",
+      "decimals": 18,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x7900c01eed60868beea1de79730ca5633a4b6a45",
+      "symbol": "Sancho",
+      "name": "Sancho",
+      "decimals": 18,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xeb19000d90f17ffbd3ad9cdb8915d928f4980fd1",
+      "symbol": "USDC",
+      "name": "USDC",
+      "decimals": 6,
+      "chainId": 88811,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    }
+  ]
+}

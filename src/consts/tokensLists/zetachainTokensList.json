@@ -1,0 +1,146 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ZETA",
+      "name": "ZETA",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5f0b1a82749cb4e2278ec87f8bf6b618dc71a8bf",
+      "symbol": "WZETA",
+      "name": "Wrapped Zeta",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x7c8dda80bbbe1254a7aacf3219ebe1481c6e01d7",
+      "symbol": "USDT.ETH",
+      "name": "USDT.ETH",
+      "decimals": 6,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x48f80608b672dc30dc7e3dbbd0343c5f02c738eb",
+      "symbol": "BNB.BSC",
+      "name": "BNB.BSC",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x13a0c5930c028511dc02665e7285134b6d11a5f4",
+      "symbol": "BTC.BTC",
+      "name": "BTC.BTC",
+      "decimals": 8,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xd97b1de3619ed2c6beb3860147e30ca8a7dc9891",
+      "symbol": "ETH.ETH",
+      "name": "ETH.ETH",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x91d4f0d54090df2d81e834c3c8ce71c6c865e79f",
+      "symbol": "USDT.BSC",
+      "name": "USDT.BSC",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x05ba149a7bd6dc1f937fa9046a9e05c05f3b18b0",
+      "symbol": "USDC.BSC",
+      "name": "USDC.BSC",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x0cbe0df132a6c6b4a2974fa1b7fb953cf0cc798a",
+      "symbol": "USDC.ETH",
+      "name": "USDC.ETH",
+      "decimals": 6,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x45334a5b0a01ce6c260f2b570ec941c680ea62c0",
+      "symbol": "stZETA",
+      "name": "Staked ZETA",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xadf73eba3ebaa7254e859549a44c74ef7cff7501",
+      "symbol": "POL.POLYGON",
+      "name": "ZetaChain ZRC20 Polygon POL-polygon_mainnet",
+      "decimals": 18,
+      "chainId": 7000,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/67573/large/images.png?1753185395",
+      "tags": []
+    },
+    {
+      "address": "0xd45f47412073b75b7c70728ad9a45dee0ee01bac",
+      "symbol": "TON.TON",
+      "name": "ZetaChain ZRC20 TON Mainnet TON",
+      "decimals": 9,
+      "chainId": 7000,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

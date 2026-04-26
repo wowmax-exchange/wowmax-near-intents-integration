@@ -1,0 +1,162 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ETH",
+      "name": "Ether",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x0dc808adce2099a9f62aa87d9670745aba741746",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xec901da9c68e90798bbbb74c11406a32a70652c3",
+      "symbol": "STONE",
+      "name": "StakeStone Ether",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb73603c5d87fa094b7314c74ace2e64d165016fb",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "decimals": 6,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xf417f5a458ec102b90352f697d6e2ac3a3d2851f",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xbdad407f77f44f7da6684b416b1951eca461fb07",
+      "symbol": "wUSDM",
+      "name": "Wrapped Mountain Protocol USD",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2fe3ad97a60eb7c79a976fc18bb5ffd07dd94ba5",
+      "symbol": "wstETH",
+      "name": "Wrapped liquid staked Ether 2.0",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x91647632245cabf3d66121f86c387ae0ad295f9a",
+      "symbol": "iZi",
+      "name": "iZUMi Token",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x95cef13441be50d20ca4558cc0a27b601ac544e5",
+      "symbol": "MANTA",
+      "name": "Manta",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x7746ef546d562b443ae4b4145541a3b1a3d75717",
+      "symbol": "vMANTA",
+      "name": "Bifrost Voucher MANTA",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/34707/large/vMANTA.png?1705893023",
+      "tags": []
+    },
+    {
+      "address": "0x649d4524897ce85a864dc2a2d5a11adb3044f44a",
+      "symbol": "mUSD",
+      "name": "mUSD",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38336/large/token_m_usd.png?1717126272",
+      "tags": []
+    },
+    {
+      "address": "0x20a512dbdc0d006f46e6ca11329034eb3d18c997",
+      "symbol": "LAB.m",
+      "name": "LayerBank Token",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xaccbc418a994a27a75644d8d591afc22faba594e",
+      "symbol": "mETH",
+      "name": "mETH",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38337/large/token_m_eth.png?1717126380",
+      "tags": []
+    },
+    {
+      "address": "0x42445243a984e8cde332fd7f11d209a1de574f3d",
+      "symbol": "PONK",
+      "name": "PONK",
+      "decimals": 18,
+      "chainId": 169,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ETH",
+      "name": "Ether",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x06efdbff2a14a7c8e15944d1f4a48f9f95f663a4",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "decimals": 6,
+      "chainId": 534352,
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xf55bec9cafdbe8730f096aa55dad6d22d44099df",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 534352,
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xca77eb3fefe3725dc33bccb54edefc3d9f764f97",
+      "symbol": "DAI",
+      "name": "Dai Stablecoin",
+      "decimals": 18,
+      "chainId": 534352,
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x3c1bca5a656e69edcd0d4e36bebb3fcdaca60cf1",
+      "symbol": "WBTC",
+      "name": "Wrapped BTC",
+      "decimals": 8,
+      "chainId": 534352,
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5300000000000000000000000000000000000004",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 534352,
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xeb466342c4d449bc9f53a865d5cb90586f405215",
+      "symbol": "axlUSDC",
+      "name": "Axelar Wrapped USDC",
+      "decimals": 6,
+      "chainId": 534352,
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x80137510979822322193fc997d400d5a6c747bf7",
+      "symbol": "STONE",
+      "name": "StakeStone Ether",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/33103/large/200_200.png?1702602672",
+      "tags": []
+    },
+    {
+      "address": "0xf610a9dfb7c89644979b4a0f27063e9e7d7cda32",
+      "symbol": "wstETH",
+      "name": "Wrapped liquid staked Ether 2.0",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/32615/large/wsteth.png?1698735772",
+      "tags": []
+    },
+    {
+      "address": "0xa25b25548b4c98b0c7d3d27dca5d5ca743d68b7f",
+      "symbol": "wrsETH",
+      "name": "rsETHWrapper",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/37919/large/rseth.png?1715936438",
+      "tags": []
+    },
+    {
+      "address": "0x1467b62a6ae5cdcb10a6a8173cfe187dd2c5a136",
+      "symbol": "SIS",
+      "name": "Symbiosis",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/20805/large/SymbiosisFinance_logo-150x150.jpeg?1696520198",
+      "tags": []
+    },
+    {
+      "address": "0x01f0a31698c4d065659b9bdc21b3610292a1c506",
+      "symbol": "weETH",
+      "name": "Wrapped eETH",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/33033/large/weETH.png?1701438396",
+      "tags": []
+    },
+    {
+      "address": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
+      "symbol": "eBTC",
+      "name": "ether.fi BTC",
+      "decimals": 8,
+      "chainId": 534352,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x2fc5cf65fd0a660801f119832b2158756968266d",
+      "symbol": "CHI",
+      "name": "Chi USD",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/37906/large/CHI_PNG200x200.png?1715932591",
+      "tags": []
+    },
+    {
+      "address": "0x939778d83b46b456224a33fb59630b11dec56663",
+      "symbol": "eUSD",
+      "name": "ether.fi USD",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x77fbf86399ed764a084f77b9accb049f3dbc32d2",
+      "symbol": "loreUSD",
+      "name": "Lore USD",
+      "decimals": 18,
+      "chainId": 534352,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

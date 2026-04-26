@@ -1,0 +1,752 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ETH",
+      "name": "Ether",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x4300000000000000000000000000000000000004",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xe7903b1f75c534dd8159b313d92cdcfbc62cb3cd",
+      "symbol": "wrsETH",
+      "name": "rsETHWrapper",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb1a5700fa2358173fe465e6ea4ff52e36e88e2ad",
+      "symbol": "BLAST",
+      "name": "Blast",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x04c0599ae5a44757c0af6f9ec3b93da8976c150a",
+      "symbol": "weETH",
+      "name": "Wrapped eETH",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x20fe91f17ec9080e3cac2d688b4ecb48c5ac3a9c",
+      "symbol": "YES",
+      "name": "YES",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x4300000000000000000000000000000000000003",
+      "symbol": "USDB",
+      "name": "USDB",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x818a92bc81aad0053d72ba753fb5bc3d0c5c0923",
+      "symbol": "JUICE",
+      "name": "Juice",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb582dc28968c725d2868130752afa0c13ebf9b1a",
+      "symbol": "BEPE",
+      "name": "Blast Pepe",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo",
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x67fa2887914fa3729e9eed7630294fe124f417a0",
+      "symbol": "YIELD",
+      "name": "Yield Token",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2416092f143378750bb29b79ed961ab195cceea5",
+      "symbol": "ezETH",
+      "name": "Renzo Restaked ETH",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xeb466342c4d449bc9f53a865d5cb90586f405215",
+      "symbol": "axlUSDC",
+      "name": "Axelar Wrapped USDC",
+      "decimals": 6,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x42e12d42b3d6c4a74a88a61063856756ea2db357",
+      "symbol": "ORBIT",
+      "name": "Orbit Protocol",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5fe8534a6f96cb01261bd96e98c17c2c1cab3204",
+      "symbol": "BAJA",
+      "name": "Baja",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x73c369f61c90f03eb0dd172e95c90208a28dc5bc",
+      "symbol": "OLE",
+      "name": "OLE token powering both DistrictOne and OpenLeverage",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9a50953716ba58e3d6719ea5c437452ac578705f",
+      "symbol": "mwstETH-WPUNKS:20",
+      "name": "MetaStreet V2 Deposit: WPUNKS-wstETH:20",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x9151260c16f96661704538cf1d8b7b5e41bcf0b4",
+      "symbol": "BB",
+      "name": "BLASTBROS",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xc8662418d9654154de1b14ad65c64a02a9940667",
+      "symbol": "REFUND",
+      "name": "REFUND",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xc6c52c3019562bfd585d10d1f33d0e01ac6473cc",
+      "symbol": "WCD",
+      "name": "WcDonalds",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x3c2124e54924766d5bb105c59dc44dadc5e40379",
+      "symbol": "INTEL",
+      "name": "Intel AI",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x9dc8bc029aeb48df151d6a84d1924605fa4d3343",
+      "symbol": "RELAX",
+      "name": "Relax",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xf135a75de82471e4dca477e041b4cb38eb57a563",
+      "symbol": "MLM",
+      "name": "DO NOT BUY THIS TOKEN OK THANKS",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xa9f886d1e1caf0404f4b9536818aaee4b6799ec2",
+      "symbol": "YOKAI",
+      "name": "YokAI: Generative Monsters",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x2954baf1fc870687cf01bf51aeb48f45fbc89cbc",
+      "symbol": "PEWPEW",
+      "name": "PewPew Token",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x0b4d0ee29857c3961b380d4ec138ea5814e346b9",
+      "symbol": "$PACM",
+      "name": "P@cman Blastoff",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x457307fb6d7fb5425077c2c87eef233f3ccbc9a5",
+      "symbol": "BOGE",
+      "name": "Blast Doge",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x0e89c2ec71cfb5b5f95e9aaf49bd5ce7518f4105",
+      "symbol": "BOMB",
+      "name": "Bomblast",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xcd7738ea5bd56754e9f8750899b8b049ab726c0c",
+      "symbol": "POO",
+      "name": "POO",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x9184469dd2afca123ea737d6e14a97489cd27fcc",
+      "symbol": "1984",
+      "name": "Blastar",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x8b1adcef67c6f00bb069dafecdc09a24503e4922",
+      "symbol": "PEPEB",
+      "name": "PeperBlaster",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x012472db3eb32656de2ba307af97d645b2c9f21f",
+      "symbol": "ThrusterDOGE",
+      "name": "ThrusterDoge",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x34050224f9ea1859790b7cbbbe2264f1204771a6",
+      "symbol": "BINU",
+      "name": "Blast Inu",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x7217124c626f0b7077be91df939195c9a8184ecc",
+      "symbol": "FINGER",
+      "name": "Finger Blast",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xa43904ba981c92bc7100462f1d09fed8f8e6f5a5",
+      "symbol": "MIA",
+      "name": "Mia The Maltese",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x2de3e0466d83e2257271bac31aa36ca8458b7a9d",
+      "symbol": "PMAN",
+      "name": "PACMAN",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x7976acbec69319ef2a3ab365c3bae3562f06571c",
+      "symbol": "BLUMP",
+      "name": "Trump Blast Biden",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x83014c36c56308731a1b95bde674ba9a83fd8d35",
+      "symbol": "BDOG",
+      "name": "Blast Dog",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xc38094106a2da793a498d23a3386e087d56eeb80",
+      "symbol": "block",
+      "name": "Block",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x18437b9b152a2dca5cc8967b2332791023d97b63",
+      "symbol": "TSALB",
+      "name": "TSALB",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x7984fd29cbda1a249e50475a3695faf9f410be7a",
+      "symbol": "BAI",
+      "name": "Blast AI",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xccb9bd9dc1fb6244411f7f50b15339cdb89112aa",
+      "symbol": "BLOGE",
+      "name": "BLOGE",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x5d9edd7c88e28ccbc2bd305585eefba1311f0cf1",
+      "symbol": "MsPacman",
+      "name": "MsPacman",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+      "symbol": "USDe",
+      "name": "USDe",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x216a5a1135a9dab49fa9ad865e0f22fe22b5630a",
+      "symbol": "PUMP",
+      "name": "Pump",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x5ffd9ebd27f2fcab044c0f0a26a45cb62fa29c06",
+      "symbol": "PAC",
+      "name": "PacMoon",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x9bd75c164daf830733ac2ea71a0258f95aac7c57",
+      "symbol": "BCat",
+      "name": "BlastCat",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xd6b3d5c6cad5d7111aa1f5769fe8393f9c02ebbe",
+      "symbol": "SSSMG",
+      "name": "Slip Silk Sleep Mask Gold",
+      "decimals": 9,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x75b24fe21f155d6da688b01781844cf0a3f43589",
+      "symbol": "BLAST",
+      "name": "Blast Man",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x491e6de43b55c8eae702edc263e32339da42f58c",
+      "symbol": "ESE",
+      "name": "eesee",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/35182/large/Eesee.jpg?1707796753",
+      "tags": []
+    },
+    {
+      "address": "0x59c159e5a4f4d1c86f7abdc94b7907b7473477f6",
+      "symbol": "BLASTUP",
+      "name": "BlastUP Token",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/36054/large/blastup_icon_logo.png?1710403683",
+      "tags": []
+    },
+    {
+      "address": "0x15d24de366f69b835be19f7cf9447e770315dd80",
+      "symbol": "KAP",
+      "name": "KAP Games",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/27682/large/KAP_Logo.png?1696526710",
+      "tags": []
+    },
+    {
+      "address": "0x000000daa580e54635a043d2773f2c698593836a",
+      "symbol": "OHNO",
+      "name": "Oh No",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/36488/large/ohno.jpeg?1711563729",
+      "tags": []
+    },
+    {
+      "address": "0x4fee793d435c6d2c10c135983bb9d6d4fc7b9bbd",
+      "symbol": "USD+",
+      "name": "USD+",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/39627/large/usd_plus.png?1723181444",
+      "tags": []
+    },
+    {
+      "address": "0xf77dd21c5ce38ac08786be35ef1d1dec1a6a15f3",
+      "symbol": "YOLO",
+      "name": "YOLO",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38723/large/token-yolo.png?1718477580",
+      "tags": []
+    },
+    {
+      "address": "0x9ad7bd82ac87952981496a7ff13ef0b2fa25ff6c",
+      "symbol": "WAT?",
+      "name": "WAT?",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x2f44e24ea784db0de92adf598563834f593bd5a2",
+      "symbol": "DOG",
+      "name": "BLAST DOG",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x59d44c86be2a96ec8b61b17eff0b7efa447b14c6",
+      "symbol": "FAMILY",
+      "name": "FAMILY",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x3092612bb2340146708f3e79940795fe4e37c398",
+      "symbol": "MONO-V2",
+      "name": "Monoswap V2",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xe4c1fe630b096f19ce8e55a4888e8d8e1e1dd0bf",
+      "symbol": "BB",
+      "name": "Black Box",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x5be047e504d4e8d3f6846b5bfc3ef1371c08749d",
+      "symbol": "SNP",
+      "name": "$snipe",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x9aec706cf873f8b944a970cd5bf2430f8bc344c9",
+      "symbol": "PUDGE",
+      "name": "PUDGE",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://assets.geckoterminal.com/e6vj0e65xeze5loyi4tq1f9ecmmp",
+      "tags": []
+    },
+    {
+      "address": "0x2f7acab1e2cc551d9423e74c0fd625b957d52efd",
+      "symbol": "GOODY",
+      "name": "Goody",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x0eb0f026f369b8a9ae0e31a82d093d58451eaa0e",
+      "symbol": "2TOP",
+      "name": "DOUBLETOP",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xf3438e0361ccbb9cf5b8cd2e3b00d7b5d70ca3d6",
+      "symbol": "VLT",
+      "name": "VAULTCOIN",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x60d1eb5359afb72bc3538b7c7541553dec96f6c0",
+      "symbol": "DINO",
+      "name": "DINO",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x903a6180cb3fa134a5dc50fe7d56948f9365c857",
+      "symbol": "AFFI",
+      "name": "AFFILION COIN",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xb6e0d8a730c6e5c85c637b1cf7ad6fd07927b965",
+      "symbol": "bPEPE",
+      "name": "Blastin Pepes",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38717/large/blastinpepes.png?1718474635",
+      "tags": []
+    },
+    {
+      "address": "0x69f285a1546674889307f15969dbe1ca4285a82f",
+      "symbol": "ILMEAALIM",
+      "name": "ilmeaalim",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xd55edfc79c0d14084260d16f38bda75e28abfb6a",
+      "symbol": "OFF",
+      "name": "OFF",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/37828/large/profile-3_1.png?1715669157",
+      "tags": []
+    },
+    {
+      "address": "0xd58c3ae0e45d47e07556fe2d46b3a375c6dd29e1",
+      "symbol": "RUG",
+      "name": "Ruggables",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x53a00aa8bbdffbeca0090b9ea7b2dadb9c5e51fa",
+      "symbol": "BUY",
+      "name": "JUST BUY, KEEP BUY",
+      "decimals": 18,
+      "chainId": 81457,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

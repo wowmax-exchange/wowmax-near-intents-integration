@@ -1,0 +1,234 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000",
+      "symbol": "METIS",
+      "name": "Metis",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "METIS",
+      "name": "Native Metis",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo",
+        "hidden"
+      ]
+    },
+    {
+      "address": "0xbb06dca3ae6887fabf931640f67cab3e3a16f4dc",
+      "symbol": "m.USDT",
+      "name": "m.USDT",
+      "decimals": 6,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xea32a96608495e54156ae48931a7c20f0dcc1a21",
+      "symbol": "m.USDC",
+      "name": "m.USDC",
+      "decimals": 6,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x420000000000000000000000000000000000000a",
+      "symbol": "WETH",
+      "name": "Ether",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x75cb093e4d61d2a2e65d8e0bbb01de8d89b53481",
+      "symbol": "WMETIS",
+      "name": "WMETIS",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x69fdb77064ec5c84fa2f21072973eb28441f43f3",
+      "symbol": "TETHYS",
+      "name": "TETHYS",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x096a84536ab84e68ee210561ffd3a038e79736f1",
+      "symbol": "ENKI",
+      "name": "ENKI Protocol",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x303241e2b3b4aed0bb0f8623e7442368fed8faf3",
+      "symbol": "alUSD",
+      "name": "Alchemix USD",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x6f05709bc91bad933346f9e159f0d3fdbc2c9dce",
+      "symbol": "HERA",
+      "name": "HERA",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xaf20f5f19698f1d19351028cd7103b63d30de7d7",
+      "symbol": "WAGMI",
+      "name": "Wagmi",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x90fe084f877c65e1b577c7b2ea64b8d8dd1ab278",
+      "symbol": "NETT",
+      "name": "NETT",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x12d84f1cfe870ca9c9df9785f8954341d7fbb249",
+      "symbol": "BUSD",
+      "name": "Poly-Peg BUSD",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0xa5b55ab1daf0f8e1efc0eb1931a957fd89b918f4",
+      "symbol": "WBTC",
+      "name": "WBTC",
+      "decimals": 8,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x74ce2c404fc14c7b8e8e571c8e24a20c2bbad9ed",
+      "symbol": "BANG",
+      "name": "Bang",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x6f95fff33660112e1fa8db0b854b098ac23120d6",
+      "symbol": "CALITH",
+      "name": "Corrupted Alith",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x17c09cfc96c865cf546d73365cedb6dc66986963",
+      "symbol": "JEWEL",
+      "name": "JEWEL",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/18570/large/jewel_token_x2.png?1702076846",
+      "tags": []
+    },
+    {
+      "address": "0x4aac94985cd83be30164dfe7e9af7c054d7d2121",
+      "symbol": "HUM",
+      "name": "Hummus",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/25116/large/6238d9732c84fbda3a99f518_hummus_ssymbol.png?1696524266",
+      "tags": []
+    },
+    {
+      "address": "0xf81d5d9180b7f6261537db7e34fe3a3e8cd19078",
+      "symbol": "XZUKI",
+      "name": "Xzuki",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x721532bc0da5ffaeb0a6a45fb24271e8098629a7",
+      "symbol": "BYTE",
+      "name": "BinaryDAO Token",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/24539/large/binarydao.PNG?1696523717",
+      "tags": []
+    },
+    {
+      "address": "0x97a2de3a09f4a4229369ee82c7f76be1a5564661",
+      "symbol": "eMetis",
+      "name": "Enki Metis",
+      "decimals": 18,
+      "chainId": 1088,
+      "logoURI": "",
+      "tags": []
+    }
+  ]
+}

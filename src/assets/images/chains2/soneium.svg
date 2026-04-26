@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" width="16" height="16" viewBox="0 0 36 36" class="LogoTitle_logo__pKgOE" aria-hidden="true">
+<defs>
+<linearGradient id="paint0_linear_146_4204" x1="202.914" y1="415.601" x2="414.101" y2="204.767" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B090F5"/>
+<stop offset="1" stop-color="#5FBFFF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_146_4204" x1="97.7189" y1="307.638" x2="308.919" y2="96.8045" gradientUnits="userSpaceOnUse">
+<stop stop-color="#68D7FA"/>
+<stop offset="1" stop-color="#7EF1B3"/>
+</linearGradient>
+</defs>
+<path fill="url(#paint0_linear_146_4204)" d="M20.307 27.712a9.98 9.98 0 0 1-9.38-2.64 9.68 9.68 0 0 1-1.57-12.051 16.8 16.8 0 0 1 2.717-3.352C15.394 6.36 21.49.344 21.49.344A17.987 17.987 0 0 0 .535 13.637a18 18 0 0 0 12.25 21.584z"></path>
+<path fill="url(#paint1_linear_146_4204)" d="M15.677 8.266a9.98 9.98 0 0 1 9.38 2.639c3.289 3.29 3.931 8.173 1.556 12.035a17 17 0 0 1-2.717 3.356 5137 5137 0 0 1-9.416 9.325 17.987 17.987 0 0 0 20.985-13.29A18 18 0 0 0 23.18.74z"></path>
+</svg>

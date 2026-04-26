@@ -1,0 +1,355 @@
+{
+  "name": "Wowmax",
+  "timestamp": "",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "",
+  "keywords": [
+    "wowmax"
+  ],
+  "tokens": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "ETH",
+      "name": "Ether",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "native",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x176211869ca2b568f2a7d4ee941e073a821ee1ff",
+      "symbol": "USDC",
+      "name": "USDC.e",
+      "decimals": 6,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f",
+      "symbol": "WETH",
+      "name": "Wrapped Ether",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "wrappedNative",
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x2416092f143378750bb29b79ed961ab195cceea5",
+      "symbol": "ezETH",
+      "name": "Renzo Restaked ETH",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xb5bedd42000b71fdde22d3ee8a79bd49a568fc8f",
+      "symbol": "wstETH",
+      "name": "Wrapped liquid staked Ether 2.0",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1bf74c010e6320bab11e2e5a532b5ac15e0b8aa6",
+      "symbol": "weETH",
+      "name": "Wrapped eETH",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xd2671165570f41bbb3b0097893300b6eb6101e6c",
+      "symbol": "wrsETH",
+      "name": "rsETHWrapper",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xa219439258ca9da29e9cc4ce5596924745e12b93",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x3aab2285ddcddad8edf438c1bab47e1a9d05a9b4",
+      "symbol": "WBTC",
+      "name": "Wrapped BTC",
+      "decimals": 8,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xeb466342c4d449bc9f53a865d5cb90586f405215",
+      "symbol": "axlUSDC",
+      "name": "Axelar Wrapped USDC",
+      "decimals": 6,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x7d43aabc515c356145049227cee54b608342c0ad",
+      "symbol": "BUSD",
+      "name": "Binance USD",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1a51b19ce03dbe0cb44c1528e34a7edd7771e9af",
+      "symbol": "LYNX",
+      "name": "Lynex",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x43e8809ea748eff3204ee01f08872f063e44065f",
+      "symbol": "MENDI",
+      "name": "Mendi Finance",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xcc22f6aa610d1b2a0e89ef228079cb3e1831b1d1",
+      "symbol": "LVC",
+      "name": "LVC",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hidden"
+      ]
+    },
+    {
+      "address": "0x5fbdf89403270a1846f5ae7d113a989f850d1566",
+      "symbol": "FOXY",
+      "name": "FOXY",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x78354f8dccb269a615a7e0a24f9b0718fdc3c7a7",
+      "symbol": "ZERO",
+      "name": "ZeroLend",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xeb1fd1dbb8adda4fa2b5a5c4bce34f6f20d125d2",
+      "symbol": "DTC",
+      "name": "Donald Toad Coin",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x1789e0043623282d5dcc7f213d703c6d8bafbb04",
+      "symbol": "LINEA",
+      "name": "Linea",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xaca92e438df0b2401ff60da7e4337b687a2435da",
+      "symbol": "mUSD",
+      "name": "MetaMask USD",
+      "decimals": 6,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0x4af15ec2a0bd43db75dd04e62faa3b8ef36b00d5",
+      "symbol": "DAI",
+      "name": "Dai Stablecoin",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": [
+        "hasLogo"
+      ]
+    },
+    {
+      "address": "0xacb54d07ca167934f57f829bee2cc665e1a5ebef",
+      "symbol": "CROAK",
+      "name": "CROAK",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38592/large/Croak-for-coingeko.png?1718092516",
+      "tags": []
+    },
+    {
+      "address": "0xe4eeb461ad1e4ef8b8ef71a33694ccd84af051c4",
+      "symbol": "REX33",
+      "name": "Etherex Liquid Staking Token",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68282/large/rex33.png?1755242075",
+      "tags": []
+    },
+    {
+      "address": "0x0d1e753a25ebda689453309112904807625befbe",
+      "symbol": "Cake",
+      "name": "PancakeSwap Token",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440",
+      "tags": []
+    },
+    {
+      "address": "0xb1afd04774c02ae84692619448b08ba79f19b1ff",
+      "symbol": "frxETH",
+      "name": "Frax Ether",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/28284/large/frxETH_icon.png?1696527284",
+      "tags": []
+    },
+    {
+      "address": "0x3ff47c5bf409c86533fe1f4907524d304062428d",
+      "symbol": "EURe",
+      "name": "Monerium EURe",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54303/large/eure.jpg?1739167959",
+      "tags": []
+    },
+    {
+      "address": "0x93f4d0ab6a8b4271f4a28db399b5e30612d21116",
+      "symbol": "STONE",
+      "name": "StakeStone Ether",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/33103/large/200_200.png?1702602672",
+      "tags": []
+    },
+    {
+      "address": "0x34b5c2936dae6698e54781edb8b1e69a2c2873f8",
+      "symbol": "RYZE",
+      "name": "Aryze",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/50814/large/Aryze_Pfp_For_Both.png?1729238552",
+      "tags": []
+    },
+    {
+      "address": "0x5ffce65a40f6d3de5332766fff6a28bf491c868c",
+      "symbol": "SolvBTC.m",
+      "name": "Free Bridged SolvBTC",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x1be3735dd0c0eb229fb11094b6c277192349ebbf",
+      "symbol": "LUBE",
+      "name": "LUBE",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/33070/large/Lube2-icon-200x200.png?1708581050",
+      "tags": []
+    },
+    {
+      "address": "0x63349ba5e1f71252ecd56e8f950d1a518b400b60",
+      "symbol": "oLYNX",
+      "name": "Option LYNX Token",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "",
+      "tags": []
+    },
+    {
+      "address": "0x12bbdc004a0e9085ff94df1717336ecbc9f9e5fe",
+      "symbol": "RUSTY",
+      "name": "RUSTY",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68367/large/photo_2025-08-16_14-15-37.jpg?1755513766",
+      "tags": []
+    },
+    {
+      "address": "0xe2a6e74118e708f7652fc4c74d2f9ee5fa210563",
+      "symbol": "NWG",
+      "name": "NotWifGary",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/38213/large/notwifgary.jpeg?1716823153",
+      "tags": []
+    },
+    {
+      "address": "0x636b22bc471c955a8db60f28d4795066a8201fa3",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "decimals": 18,
+      "chainId": 59144,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/50195/large/uni.png?1726227605",
+      "tags": []
+    }
+  ]
+}

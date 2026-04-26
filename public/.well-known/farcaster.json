@@ -1,0 +1,33 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjQ0MDMzOCwidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDMxMjRFMDdiMDQ0ZmYyMzI3Q2E4NUI4OGUxY0RCQjdFNTMzQzZCRjMifQ",
+    "payload": "eyJkb21haW4iOiJhcHAud293bWF4LmV4Y2hhbmdlIn0",
+    "signature": "JCZ4ETdqkCOlajDMyar0Xktv/4g9fl/Y39n9DpCWFi4lWjTwTRyjNH8y6TdyQN+Bk9nUj8wPzlM4aqXDPkQXTRs="
+  },
+  "baseBuilder": {
+    "ownerAddress": "0xb59DdD26065Bd6c2160BD8B82c7f6D88EE02e0f7"
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "WOWMAX",
+    "homeUrl": "https://app.wowmax.exchange",
+    "iconUrl": "https://app.wowmax.exchange/images/logo.png",
+    "splashImageUrl": "https://app.wowmax.exchange/images/logo.png",
+    "splashBackgroundColor": "#1b1a4d",
+    "subtitle": "DEX Aggregator, Copy Trading",
+    "description": "DEX Aggregator, Copy Trading, Cross-Chain",
+    "screenshotUrls": [
+      "https://app.wowmax.exchange/images/screenshots/swap.png",
+      "https://app.wowmax.exchange/images/screenshots/copy-trading.png",
+      "https://app.wowmax.exchange/images/screenshots/trader.png"
+    ],
+    "primaryCategory": "finance",
+    "tags": ["finance", "exchange", "aggregator", "copytrading", "crosschain"],
+    "heroImageUrl": "https://app.wowmax.exchange/images/wowmaxBanner.png",
+    "tagline": "DEX Aggregator, Copy Trading",
+    "ogTitle": "WOWMAX",
+    "ogDescription": "DEX Aggregator, Copy Trading, Cross-Chain",
+    "ogImageUrl": "https://app.wowmax.exchange/images/wowmaxBanner.png",
+    "noindex": false
+  }
+}
