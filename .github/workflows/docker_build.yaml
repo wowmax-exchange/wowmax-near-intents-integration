@@ -33,6 +33,6 @@ jobs:
         uses: docker/build-push-action@v3
         with:
           push: true
-          tags: ghcr.io/wowswap-io/${{ github.event.repository.name }}:${{ env.GIT_BRANCH }}
+          tags: ghcr.io/${{ github.repository_owner }}/${{ github.event.repository.name }}:${{ env.GIT_BRANCH }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
